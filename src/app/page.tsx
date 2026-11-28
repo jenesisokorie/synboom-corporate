@@ -239,13 +239,13 @@ export default function Home() {
                     Android Beta Available
                   </div>
                   <h3 className="text-xl sm:text-2xl font-bold tracking-tight">
-                    Specs v1.0.1 Beta
+                    Specs v1.1.0 Beta
                   </h3>
                   <div className="mt-2 inline-block bg-amber-400/20 border border-amber-300/40 text-amber-200 text-xs px-3 py-1.5 rounded-full font-medium">
                     🎁 <strong>Perk:</strong> 2 Months Free Business Plan on launch!
                   </div>
                   <p className="text-slate-300 text-xs sm:text-sm mt-2 leading-relaxed">
-                    Download the testing APK directly to your device and test early features.
+                    Updated &amp; optimized from tester feedback — now with Studio Hub, Team Roles, Payroll &amp; Consultation Bookings.
                   </p>
                 </div>
                 <div className="relative z-10 pt-1">
@@ -253,7 +253,7 @@ export default function Home() {
                     onClick={() => setDownloadModalOpen(true)}
                     className="w-full py-6 text-sm sm:text-base font-bold bg-[#990000] hover:bg-[#7a0000] text-white flex items-center justify-center gap-2 rounded-xl transition-all shadow-md hover:-translate-y-0.5"
                   >
-                    <Download className="w-4 h-4" /> Download APK (v1.0.1)
+                    <Download className="w-4 h-4" /> Download APK (v1.1.0)
                   </Button>
                 </div>
               </div>

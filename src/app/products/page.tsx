@@ -104,7 +104,7 @@ export default function ProductsPage() {
               className="py-6 px-8 text-base font-bold rounded-full shadow-lg shadow-[#990000]/30 flex items-center justify-center gap-2 hover:-translate-y-0.5 transition-all w-full sm:w-auto"
             >
               <Download className="w-5 h-5" />
-              Download Specs APK (v1.0.1)
+              Download Specs APK (v1.1.0)
             </Button>
             <a
               href="#testing-feedback"
@@ -366,7 +366,7 @@ export default function ProductsPage() {
             <div className="relative z-10 space-y-4">
               <div className="inline-flex items-center gap-2 text-xs font-bold tracking-widest text-[#990000] uppercase bg-red-50 border border-red-100 px-3.5 py-1.5 rounded-full">
                 <Smartphone className="w-3.5 h-3.5 text-[#990000]" />
-                Specs Android Beta (v1.0.1)
+                Specs Android Beta (v1.1.0)
               </div>
 
               <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#000066] tracking-tight">
@@ -374,7 +374,7 @@ export default function ProductsPage() {
               </h2>
 
               <p className="text-slate-600 max-w-xl mx-auto text-sm sm:text-base leading-relaxed">
-                Experience our offline-first measurement vault and studio management system. Install directly on your Android device and test our latest features.
+                Updated and optimized from early tester feedback — now featuring Studio Hub, Multi-Role Team Management, Payroll &amp; Commissions, Consultation Bookings, and smoother performance.
               </p>
 
               <div className="pt-2 max-w-md mx-auto">
@@ -384,7 +384,7 @@ export default function ProductsPage() {
                   className="w-full py-6 px-8 text-base font-bold rounded-full shadow-lg shadow-[#990000]/25 flex items-center justify-center gap-2.5 hover:-translate-y-0.5 transition-all"
                 >
                   <Download className="w-5 h-5" />
-                  Download Specs APK (v1.0.1)
+                  Download Specs APK (v1.1.0)
                 </Button>
                 <p className="text-xs text-slate-400 mt-2.5">
                   Direct Android APK (.apk) • Free early access • No credit card required

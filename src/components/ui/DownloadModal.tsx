@@ -14,7 +14,7 @@ interface DownloadModalProps {
 export function DownloadModal({
   isOpen,
   onClose,
-  downloadUrl = "https://github.com/jenesisokorie/synboom-corporate/releases/download/v1.0.1/Specs.v1.0.1.apk",
+  downloadUrl = "https://github.com/jenesisokorie/synboom-corporate/releases/download/v1.1.0/Specs.v1.1.0.apk",
 }: DownloadModalProps) {
   const [email, setEmail] = useState("");
   const [name, setName] = useState("");
@@ -35,7 +35,7 @@ export function DownloadModal({
     if (name) formData.append("name", name);
     formData.append(
       "message",
-      `New tester downloaded Specs v1.0.1 APK!\n\nEmail: ${email}\nName: ${name || "Not provided"}\nTimestamp: ${new Date().toISOString()}`
+      `New tester downloaded Specs v1.1.0 APK!\n\nEmail: ${email}\nName: ${name || "Not provided"}\nTimestamp: ${new Date().toISOString()}`
     );
 
     try {
@@ -50,7 +50,7 @@ export function DownloadModal({
         // Automatically trigger file download
         const link = document.createElement("a");
         link.href = downloadUrl;
-        link.download = "Specs.v1.0.1.apk";
+        link.download = "Specs.v1.1.0.apk";
         document.body.appendChild(link);
         link.click();
         document.body.removeChild(link);
@@ -104,7 +104,7 @@ export function DownloadModal({
 
               <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/10 border border-white/20 text-[11px] sm:text-xs font-semibold text-red-200 mb-2.5">
                 <Sparkles className="w-3.5 h-3.5 text-amber-300" />
-                Specs v1.0.1 Android Beta
+                Specs v1.1.0 Android Beta
               </div>
 
               <h3 className="text-xl sm:text-2xl font-bold tracking-tight">
@@ -197,7 +197,7 @@ export function DownloadModal({
                       Download Triggered!
                     </h4>
                     <p className="text-xs md:text-sm text-slate-500 mt-1.5 leading-relaxed">
-                      Your download for <strong>Specs v1.0.1 APK</strong> should start automatically in your browser.
+                      Your download for <strong>Specs v1.1.0 APK</strong> should start automatically in your browser.
                     </p>
                   </div>
 
@@ -207,7 +207,7 @@ export function DownloadModal({
                     </p>
                     <a
                       href={downloadUrl}
-                      download="Specs.v1.0.1.apk"
+                      download="Specs.v1.1.0.apk"
                       className="inline-flex items-center gap-1.5 text-[#000066] font-bold underline hover:text-[#990000]"
                     >
                       <Download className="w-3.5 h-3.5" /> Click here to manually download
