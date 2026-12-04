@@ -68,6 +68,14 @@ export function Footer() {
                   Terms of Service
                 </Link>
               </li>
+              <li>
+                <Link
+                  href="/specs/delete-account"
+                  className="hover:text-[#000066] transition-colors inline-block"
+                >
+                  Specs Data Deletion
+                </Link>
+              </li>
             </ul>
           </div>
 
